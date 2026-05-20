@@ -1,0 +1,3 @@
+- [Project stack & Supabase 클라이언트 분리](project_stack.md) — Next.js 16 + @supabase/ssr 서버/브라우저 클라이언트 분리, async cookies()
+- [인증 게이팅 + SSR 초기 데이터 패턴](auth_gating_pattern.md) — app/page.tsx는 서버, app/MemoApp.tsx는 클라이언트
+- [memos 테이블 RLS 패턴](rls_pattern.md) — user_id DB default auth.uid() + 4개 정책, 클라이언트는 user_id 안 보냄
